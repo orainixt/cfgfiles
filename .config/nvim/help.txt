@@ -1,0 +1,24 @@
+####################################################################
+NVIM HELP FILE 
+####################################################################
+
+:e <file> 							Open file 
+
+:<leader>n 							Toggle NvimTree
+:<leader>e 							Open File Explorer
+:<leader>h							Show Help 
+
+[BUFFER and WINDOW]
+:bd 										Close actual buffer
+:[b											Previous Buffer
+:]b 										Next Buffer
+
+:<leader>h 							Go to Left window
+:<leader>j							Go to Lower window
+:<leader>k 							Go to Upper window
+:<leader>l 							Go to Right window
+
+
+[MASON] 
+:<leader>Mason					Open Mason Installer  
+
